@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sahara Style</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+}
+header {
+    background: #111;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+.container {
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.product {
+    background: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    flex: 1 1 calc(33% - 20px);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.product h3 {
+    margin: 0 0 10px;
+}
+.product p {
+    font-size: 14px;
+}
+.price {
+    font-weight: bold;
+    margin: 10px 0;
+}
+.whatsapp {
+    display: inline-block;
+    background: #25D366;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+@media (max-width: 768px) {
+    .product {
+        flex: 1 1 100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Sahara Style</h1>
+    <p>Modern fashion inspired by Tunisia / Mode moderne inspirée de la Tunisie</p>
+</header>
+
+<div class="container">
+    <h2>Our Collection / Notre Collection</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <h3>Classic Linen Shirt</h3>
+            <p>Light and breathable shirt, perfect for summer days.<br>Chemise légère et respirante, idéale pour l’été.</p>
+            <div class="price">79 TND</div>
+            <a class="whatsapp" href="https://wa.me/216XXXXXXXX?text=I%20want%20to%20order%20the%20Classic%20Linen%20Shirt">
+                Order via WhatsApp
+            </a>
+        </div>
+
+        <div class="product">
+            <h3>Urban Cotton T-Shirt</h3>
+            <p>Comfortable cotton t-shirt with a modern cut.<br>T-shirt en coton confortable avec une coupe moderne.</p>
+            <div class="price">45 TND</div>
+            <a class="whatsapp" href="https://wa.me/216XXXXXXXX?text=I%20want%20to%20order%20the%20Urban%20Cotton%20T-Shirt">
+                Order via WhatsApp
+            </a>
+        </div>
+
+        <div class="product">
+            <h3>Elegant Casual Pants</h3>
+            <p>Stylish pants suitable for work or casual wear.<br>Pantalon élégant adapté au travail ou au quotidien.</p>
+            <div class="price">99 TND</div>
+            <a class="whatsapp" href="https://wa.me/216XXXXXXXX?text=I%20want%20to%20order%20the%20Elegant%20Casual%20Pants">
+                Order via WhatsApp
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2026 Sahara Style — Tunisia 🇹🇳 | Contact & Orders via WhatsApp
+</footer>
+
+</body>
+</html>
